@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Clicker+Script&family=Roboto+Slab:wght@100..900&display=swap');
+
+:root {
+    --main-color: #38bdf8;
+    --bg-dark: #0f172a;
+    --bg-light: #1e293b;
+    --text-white: #ffffff;
+    --text-light: #cbd5e1;
+}
+
+/* RESET */
+body {
+    font-family: 'Roboto Slab', serif;
+    line-height: 1.6;
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #020617 !important;
+}
+
+.navbar-brand span {
+    font-family: 'Clicker Script', cursive;
+    font-size: 30px;
+    color: var(--main-color);
+}
+
+/* HOME */
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+#home h3 span {
+    color: var(--main-color);
+}
+
+#home img {
+    max-width: 280px;
+    border-radius: 50%;
+    border: 4px solid var(--main-color);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+}
+
+/* TYPING TEXT */
+.typing {
+    color: var(--main-color);
+    font-weight: 600;
+}
+
+/* CURSOR */
+.cursor {
+    width: 3px;
+    height: 24px;
+    background: var(--main-color);
+    display: inline-block;
+    margin-left: 5px;
+    animation: blink 0.8s infinite;
+    vertical-align: middle;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* ABOUT */
+#about {
+    background-color: var(--bg-light) !important;
+}
+
+#about h2 {
+    font-weight: 700;
+}
+
+/* LIST */
+.list-group-item {
+    background-color: transparent;
+    color: var(--text-light);
+    border: none;
+    border-bottom: 1px solid #334155;
+}
+
+/* PORTFOLIO */
+#portfolio {
+    background-color: var(--bg-dark);
+}
+
+.card {
+    background-color: var(--bg-light);
+    color: var(--text-white);
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* CONTACT */
+#contact {
+    background-color: #020617;
+}
+
+#contact i {
+    margin-bottom: 10px;
+    color: var(--main-color);
+}
+
+/* TEXT */
+h1, h2, h3, h4, h5 {
+    color: var(--text-white);
+}
+
+p {
+    color: var(--text-light);
+}
+
+/* BUTTON */
+.btn-primary {
+    background-color: var(--main-color);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #home {
+        text-align: center;
+    }
+
+    #home img {
+        margin-top: 20px;
+    }
+}
